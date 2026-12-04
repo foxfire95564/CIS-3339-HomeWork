@@ -7,7 +7,11 @@ node_modules/
 **/dist/
 
 # Environment and secrets
+.env
+.env.*
 !.env.example
+**/.env
+**/.env.*
 !**/.env.example
 
 # Logs
@@ -15,8 +19,12 @@ node_modules/
 npm-debug.log*
 
 # Editor settings
+.vscode/
+**/.vscode/
 
 # Temporary files
 *.tmp
 *.bak
-config.bat
+
+# Assignment requires this local-only MongoDB configuration. Never add credentials.
+!/backend/.env
